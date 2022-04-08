@@ -192,7 +192,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: VR Rig 1
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 645672292102821833, guid: 760e57d81bfdf414fbb6d295e249d6ad, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 760e57d81bfdf414fbb6d295e249d6ad, type: 3}
 --- !u!1 &599916901
 GameObject:
@@ -491,7 +492,7 @@ GameObject:
   - component: {fileID: 1915900221}
   - component: {fileID: 1915900220}
   m_Layer: 0
-  m_Name: Sphere
+  m_Name: Cirkel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
