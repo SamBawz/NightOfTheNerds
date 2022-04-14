@@ -48,7 +48,8 @@ MonoBehaviour:
   m_UpdateTrackingType: 0
   m_EnableInputTracking: 1
   m_EnableInputActions: 1
-  m_ModelPrefab: {fileID: 6285112353800838198, guid: efc100663c6d9224eadddc69ee769089, type: 3}
+  m_ModelPrefab: {fileID: 6285112353800838198, guid: efc100663c6d9224eadddc69ee769089,
+    type: 3}
   m_ModelParent: {fileID: 0}
   m_Model: {fileID: 0}
   m_AnimateModel: 0
@@ -887,7 +888,8 @@ MonoBehaviour:
   m_UpdateTrackingType: 0
   m_EnableInputTracking: 1
   m_EnableInputActions: 1
-  m_ModelPrefab: {fileID: 6285112353800838198, guid: 2b9d65e9d20a63640acc53e4700f3c2f, type: 3}
+  m_ModelPrefab: {fileID: 6285112353800838198, guid: 2b9d65e9d20a63640acc53e4700f3c2f,
+    type: 3}
   m_ModelParent: {fileID: 0}
   m_Model: {fileID: 0}
   m_AnimateModel: 0
