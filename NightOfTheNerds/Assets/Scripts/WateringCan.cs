@@ -4,10 +4,9 @@ using UnityEngine;
 
 public class WateringCan : MonoBehaviour
 {
-    bool filled = false;
+    bool filled = true;
     public GameObject well;
     public ParticleSystem waterParticles;
-    public GameObject drop;
 
     // Start is called before the first frame update
     void Start()
@@ -27,7 +26,7 @@ public class WateringCan : MonoBehaviour
         
         
         //Check rotatie x tussen 30 en 100 graden
-        if (transform.rotation.x > 30 && transform.rotation.x < 100 && filled)
+        if (transform.rotation.x < 0 && filled)
         {
             if (!waterParticles.isPlaying)
             {
