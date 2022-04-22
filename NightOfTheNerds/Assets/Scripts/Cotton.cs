@@ -15,7 +15,8 @@ public class Cotton : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (startPosition != transform.position)
+        if (Vector3.Distance(startPosition, transform.position) > 0.1)
+        //if (startPosition != transform.position)
         {
             GetComponent<Rigidbody>().constraints = RigidbodyConstraints.None;
         }
