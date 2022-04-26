@@ -16,12 +16,16 @@ public class ContinuousMovement : MonoBehaviour
     private float fallingSpeed;
     private XRRig rig;
     private Vector2 inputAxis;
+    private Vector2 NoInput;
     private CharacterController character;
+
+    public AudioSource source;
     // Start is called before the first frame update
     void Start()
     {
         character = GetComponent<CharacterController>();
         rig = GetComponent<XRRig>();
+        NoInput = new Vector2(0, 0);
     }
 
     // Update is called once per frame
@@ -29,6 +33,12 @@ public class ContinuousMovement : MonoBehaviour
     {
         InputDevice device = InputDevices.GetDeviceAtXRNode(inputSource);
         device.TryGetFeatureValue(CommonUsages.primary2DAxis, out inputAxis);
+
+        if(inputAxis != NoInput && source.isPlaying == false)
+        {
+            source.pitch = Random.Range(1, 2);
+            source.Play();
+        }
     }
 
     private void FixedUpdate()
