@@ -45,6 +45,7 @@ public class WateringCan : MonoBehaviour
 
         //Check rotation x between 30 and 100 degrees
         if (transform.rotation.x < 0 && waterLevel > 0)
+        //if (Mathf.Abs(Vector3.Dot(transform.up, Vector3.down)) < 0.125f && waterLevel > 0)
         {
             //Play watering animation
             if (!waterParticles.isPlaying)
@@ -55,7 +56,7 @@ public class WateringCan : MonoBehaviour
             foreach (GameObject cottonplant in cottonPlants)
             {
                 dist = Vector3.Distance(cottonplant.transform.position, transform.position);
-                if (dist < 1)
+                if (dist < 4)
                 {
                     groundFertility++;
                 }
