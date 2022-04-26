@@ -15,40 +15,42 @@ public class LocomotionController : MonoBehaviour
 
     public float activationTreshold = 0.1f;
 
+    private bool holdingRight = false;
+    private bool holdingLeft = false;
+
 
     void Update()
     {
-        if (leftTeleportRay)
-        {
-            if (!leftInteractionRay.isActiveAndEnabled || leftTeleportRay.isActiveAndEnabled)
-            {
-                leftTeleportRay.gameObject.SetActive(CheckIfActivated(leftTeleportRay, teleportActivationButton));
-            }
-        }
+        LeftRay();
+        RightRay();
+    }
 
-        if (rightTeleportRay)
-        {
-            if (!rightInteractionRay.isActiveAndEnabled || rightTeleportRay.isActiveAndEnabled)
-            {
-                rightTeleportRay.gameObject.SetActive(CheckIfActivated(rightTeleportRay, teleportActivationButton));
-            }
-        }
+    public void HandleSelectionRight()
+    {
+        holdingRight = !holdingRight;
+        rightInteractionRay.gameObject.SetActive(!holdingRight);
+        Debug.Log("Right:" + holdingRight);
+    }
 
-
-
-        if (leftInteractionRay)
-        {
-            if (!leftTeleportRay.isActiveAndEnabled || leftInteractionRay.isActiveAndEnabled)
-            {
-                leftInteractionRay.gameObject.SetActive(CheckIfActivated(leftInteractionRay, interactActivationButton));
-            }
-        }
+    public void RightRay()
+    {
 
         if (rightInteractionRay)
         {
-            if (!rightTeleportRay.isActiveAndEnabled || rightInteractionRay.isActiveAndEnabled)
+            if (!holdingRight)
             {
                 rightInteractionRay.gameObject.SetActive(CheckIfActivated(rightInteractionRay, interactActivationButton));
+            }
+        }
+    }
+
+    public void LeftRay()
+    {
+        if (leftTeleportRay)
+        {
+            if (true)
+            {
+                leftTeleportRay.gameObject.SetActive(CheckIfActivated(leftTeleportRay, teleportActivationButton));
             }
         }
     }
