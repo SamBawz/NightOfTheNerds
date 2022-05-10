@@ -13679,6 +13679,18 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 801062169}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &801301087 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 645672292377699466, guid: 760e57d81bfdf414fbb6d295e249d6ad,
+    type: 3}
+  m_PrefabInstance: {fileID: 1809299758}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ae26e19cd956134bbdf3c6f65bf393a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &803196075
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18127,7 +18139,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4471724834614440, guid: d855296cdd38f1d43a9018c918395080, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -84.24
+      value: -82.7
       objectReference: {fileID: 0}
     - target: {fileID: 4471724834614440, guid: d855296cdd38f1d43a9018c918395080, type: 3}
       propertyPath: m_LocalRotation.w
@@ -21403,7 +21415,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   OpenUIButton: 1
   activationTreshold: 0.1
-  controller: {fileID: 1616582691}
+  controller: {fileID: 801301087}
   canvas: {fileID: 448101117}
 --- !u!1001 &1319371920
 PrefabInstance:
@@ -25844,18 +25856,6 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1614863106}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1616582691 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1559964711, guid: 760e57d81bfdf414fbb6d295e249d6ad,
-    type: 3}
-  m_PrefabInstance: {fileID: 1809299758}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1ae26e19cd956134bbdf3c6f65bf393a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1001 &1618073429
 PrefabInstance:
   m_ObjectHideFlags: 0
