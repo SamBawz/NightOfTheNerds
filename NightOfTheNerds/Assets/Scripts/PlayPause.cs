@@ -5,20 +5,23 @@ using UnityEngine.Video;
 
 public class PlayPause : MonoBehaviour
 {
-    private VideoPlayer video;
+  public VideoPlayer video;
     private void Awake()
     {
-        video = GetComponent<VideoPlayer>();
+       // video = GetComponent<VideoPlayer>();
     }
 
     public void PlayVideo()
     {
+        Debug.Log("test 124");
         video.Play();
+        
     }
 
     public void PauseVideo()
     {
-        video.Pause();
         Debug.Log("test 123");
+        video.Pause();
+        
     }
 }
