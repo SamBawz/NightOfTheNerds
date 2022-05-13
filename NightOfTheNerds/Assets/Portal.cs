@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class Portal : MonoBehaviour
 {
+    /*
     int xRotation = 0;
 
     // Start is called before the first frame update
@@ -17,5 +18,14 @@ public class Portal : MonoBehaviour
     {
         xRotation++;
         transform.rotation = Quaternion.Euler(xRotation, 0, 0);
+    }
+    */
+
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.CompareTag("Player"))
+        {
+            Loader.Load(Loader.Scene.IntroScene);
+        }       
     }
 }
