@@ -5,11 +5,12 @@ TagManager:
   serializedVersion: 2
   tags:
   - CottonPlant
+  - Dialogue
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Dialogue
   - Water
   - UI
   - Grab
