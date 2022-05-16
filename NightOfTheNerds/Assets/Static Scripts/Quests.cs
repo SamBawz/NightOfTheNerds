@@ -4,13 +4,25 @@ using UnityEngine;
 
 public static class Quests
 {
-    public static int questsCompleted = 0;
-
-    class Quest
+    public enum Scene
     {
-        public string name;
+        IntroScene,
+        CottonScene
+    }
+
+    //All quests are made here
+    public static Quest quest_cotton_1 = new Quest(Scene.CottonScene, "Praat met oma");
+    public static Quest quest_cotton_2 = new Quest(Scene.CottonScene, "Vul de gieter met water");
+    public static Quest quest_cotton_3 = new Quest(Scene.CottonScene, "Vul de water met gieter");
+
+    public static int questsCompleted = 0;
+    public static int questId = 1;
+    public class Quest
+    {
+        public int id;
+        public Scene scene;
         public string description;
-        public bool activated = false;
+        public bool activated;
         public bool _completed;
         public bool completed {
             get { return _completed; } 
@@ -31,11 +43,14 @@ public static class Quests
         }
 
         //Constructor
-        public Quest(string QuestName, string QuestDescription)
+        public Quest(Scene QuestScene, string QuestDescription)
         {
-            name = QuestName;
+            id = questId;
+            questId++;
+            scene = QuestScene;
             description = QuestDescription;
             completed = false;
+            activated = false;
 
             //Add new quest to the quest list
             quests.Add(this);
@@ -46,12 +61,16 @@ public static class Quests
     }
 
     //All quests get automatically added to this list
-    static List<Quest> quests = new List<Quest>(5);
+    public static List<Quest> quests = new List<Quest>(5);
 
     public static void clearQuestLog()
     {
+        foreach(Quest quest in quests)
+        {
+            quest.activated = false;
+            quest.completed = false;
+        }
         questsCompleted = 0;
-        quests.Clear();
 
         //Clear the description of the ui
     }
