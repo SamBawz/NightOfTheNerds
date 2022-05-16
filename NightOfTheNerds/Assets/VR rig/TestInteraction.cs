@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class VRInput : MonoBehaviour
+public class TestInteraction : MonoBehaviour
 {
     // Start is called before the first frame update
     void Start()
@@ -14,5 +14,10 @@ public class VRInput : MonoBehaviour
     void Update()
     {
         
+    }
+
+    public void Talk()
+    {
+        Debug.Log("Hello there traveler.");
     }
 }
