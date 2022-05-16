@@ -5,34 +5,19 @@ using UnityEngine.UI;
 
 public class Dialogue : MonoBehaviour
 {
-    public Text textOB;
-    public GameObject Activator;
-    public string dialogue = "Text";
-
-    public float timer = 10f;
-
-
+    public AudioSource GrannyDialogue;
 
     void Start()
     {
-        textOB.GetComponent<Text>().enabled = false;
+        GrannyDialogue = GetComponent<AudioSource> ();
     }
 
     void OnTriggerEnter(Collider other)
     {
-        if (other.gameObject.tag == "Player")
-        {
-            textOB.GetComponent<Text>().enabled = true;
-            textOB.text = dialogue.ToString();
-            StartCoroutine(DisableText());
+        if (other.gameObject.tag == "Player") {
+            Debug.Log("hey");
+            GrannyDialogue.Play();
         }
-    }
-
-    IEnumerator DisableText()
-    {
-        yield return new WaitForSeconds(timer);
-        textOB.GetComponent<Text>().enabled = false;
-        Destroy(Activator);
 
     }
 
