@@ -19,9 +19,9 @@ public class spillage : MonoBehaviour
         if (Mathf.Abs(Vector3.Dot(transform.up, Vector3.down)) < 0.125f) {
             // Barrel is primarily neither up nor down, within 1/8 of a 90 degree rotation
             if (!spilled) {
+                Debug.Log(transform.rotation);
                 spilled = true;
-                //Vector3 position = new Vector3(transform.position.x - 10, 20, transform.position.z - 10);
-                Vector3 position = new Vector3(transform.position.x - 5, 20, transform.position.z - 5);
+                Vector3 position = new Vector3(transform.position.x - 10, 20, transform.position.z - 10);
                 Instantiate(goo, position, goo.transform.rotation);
             }
         }
