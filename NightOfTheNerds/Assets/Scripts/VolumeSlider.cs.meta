@@ -1,5 +1,9 @@
 fileFormatVersion: 2
-guid: 7e626aead6b159148a3b42f3660dcf68
+<<<<<<<< HEAD:NightOfTheNerds/Assets/Scripts/VolumeSlider.cs.meta
+guid: e003a592c845eb04a976ddd93fd674da
+========
+guid: 5e82214a51cdf96489b5a9647db9b308
+>>>>>>>> FarmScene:NightOfTheNerds/Assets/Basket.cs.meta
 MonoImporter:
   externalObjects: {}
   serializedVersion: 2

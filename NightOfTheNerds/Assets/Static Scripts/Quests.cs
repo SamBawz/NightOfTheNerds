@@ -4,53 +4,44 @@ using UnityEngine;
 
 public static class Quests
 {
-    public enum Scene
-    {
-        IntroScene,
-        CottonScene
-    }
-
     //All quests are made here
-    public static Quest quest_cotton_1 = new Quest(Scene.CottonScene, "Praat met oma");
-    public static Quest quest_cotton_2 = new Quest(Scene.CottonScene, "Vul de gieter met water");
-    public static Quest quest_cotton_3 = new Quest(Scene.CottonScene, "Vul de water met gieter");
+    /*
+    public static Quest quest_cotton_1 = new Quest(1, "Praat met oma");
+    public static Quest quest_cotton_2 = new Quest(2, "Vul de gieter met water");
+    public static Quest quest_cotton_3 = new Quest(3, "Vul de water met gieter");
+    */
 
     public static int questsCompleted = 0;
-    public static int questId = 1;
     public class Quest
     {
-        public int id;
-        public Scene scene;
         public string description;
         public bool activated;
         public bool _completed;
+
         public bool completed {
             get { return _completed; } 
             set { 
                 _completed = value;
 
                 //Count how many quests are completed
-                int completed = 0;
+                int numberCompleted = 0;
                 foreach (Quest quest in quests)
                 {
                     if (quest.completed == true)
                     {
-                        completed++;
+                        numberCompleted++;
                     }
                 }
-                questsCompleted = completed;
+                questsCompleted = numberCompleted;
             }  
         }
 
         //Constructor
-        public Quest(Scene QuestScene, string QuestDescription)
+        public Quest(string QuestDescription, bool QuestActivated)
         {
-            id = questId;
-            questId++;
-            scene = QuestScene;
             description = QuestDescription;
+            activated = QuestActivated;
             completed = false;
-            activated = false;
 
             //Add new quest to the quest list
             quests.Add(this);
@@ -61,7 +52,7 @@ public static class Quests
     }
 
     //All quests get automatically added to this list
-    public static List<Quest> quests = new List<Quest>(5);
+    public static List<Quest> quests = new List<Quest>();
 
     public static void clearQuestLog()
     {
