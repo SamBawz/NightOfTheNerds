@@ -35,11 +35,6 @@ public class WateringCan : MonoBehaviour
         {
             waterLevel = 1500;
             GetComponent<MeshRenderer>().material = orginalMaterial;
-
-            //Update quests
-            Quests.quests[2].activated = true;
-            Quests.quests[1].completed = true;
-            Quests.quests[1].activated = false;
         }
 
         //Update material when can is empty
@@ -67,8 +62,7 @@ public class WateringCan : MonoBehaviour
                 }
             }
             //Remove water from can
-            //TURNED OFF FOR NOW
-            //waterLevel--;
+            waterLevel--;
         }
         else if (!waterParticles.isStopped)
         {
@@ -77,17 +71,10 @@ public class WateringCan : MonoBehaviour
         }
 
         //Spawn water cube
-        if (groundFertility > 100)
+        if (groundFertility > 100 && !waterCubeSpawned)
         {
-            if(!waterCubeSpawned)
-            {
-                waterCubeSpawned = true;
-                Instantiate(waterCube, waterCubePosition, WaterCubeRotation);
-            }
-
-            //Play sound and complete quests
-            Quests.quests[2].completed = true;
-            Audio.instance.sounds[1].playSound();
+            waterCubeSpawned = true;
+            Instantiate(waterCube, waterCubePosition, WaterCubeRotation);
         }
     }
 }
