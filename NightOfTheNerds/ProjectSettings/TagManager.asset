@@ -6,6 +6,7 @@ TagManager:
   tags:
   - CottonPlant
   - Dialogue
+  - Cotton
   layers:
   - Default
   - TransparentFX

@@ -13,13 +13,11 @@ public class Audio : MonoBehaviour
     public class Sound
     {
         public AudioClip source;
-        public string name;
         private bool isPlayed;
 
-        public Sound(AudioClip audioSource, string audioName)
+        public Sound(AudioClip audioSource)
         {
             source = audioSource;
-            name = audioName;
             isPlayed = false;
         }
 

@@ -45,4 +45,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   sounds:
   - source: {fileID: 8300000, guid: c91dae3d035fe46448e9e8b6f5202fff, type: 3}
-    name: Intro
+  - source: {fileID: 8300000, guid: 41cc7bcc2ca336644adef09b087de6f5, type: 3}
+  - source: {fileID: 8300000, guid: a0af69ec1d549f247b54d081cb82245c, type: 3}
+  - source: {fileID: 8300000, guid: 42dd243447d2a74408cb6f34efec1b6b, type: 3}
+  - source: {fileID: 8300000, guid: 7466fa48ee358eb46b76508615c26c6f, type: 3}
