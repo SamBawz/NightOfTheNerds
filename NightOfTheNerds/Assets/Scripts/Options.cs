@@ -17,7 +17,8 @@ public class Options : MonoBehaviour
     public void OpenOptionsUI()
     {
         optionsUI.enabled = mainUI.enabled;
-        mainUI.enabled = !optionsUI.enabled;    
+        mainUI.enabled = !optionsUI.enabled;
+
     }
 
 }

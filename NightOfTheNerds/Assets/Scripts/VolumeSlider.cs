@@ -6,16 +6,18 @@ using UnityEngine.UI;
 public class VolumeSlider : MonoBehaviour
 {
     public Slider slider;
+    public List<AudioSource> audioSources;
 
-    // Start is called before the first frame update
     void Start()
     {
-        
+        ChangeVolume();
     }
 
-    // Update is called once per frame
-    void Update()
+    public void ChangeVolume()
     {
-        
+        foreach(AudioSource audio in audioSources)
+        {
+            audio.volume = slider.value;
+        }
     }
 }
