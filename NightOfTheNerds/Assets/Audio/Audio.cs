@@ -13,7 +13,7 @@ public class Audio : MonoBehaviour
     public class Sound
     {
         public AudioClip source;
-        private bool isPlayed;
+        public bool isPlayed;
 
         public Sound(AudioClip audioSource)
         {
@@ -52,5 +52,13 @@ public class Audio : MonoBehaviour
         //Create a gameobject that's gonna play sounds
         soundGameObject = new GameObject("sound");
         audioSource = soundGameObject.AddComponent<AudioSource>();
+    }
+
+    public static void resetAudio()
+    {
+        foreach(Sound audio in instance.sounds)
+        {
+            audio.isPlayed = false;
+        }
     }
 }

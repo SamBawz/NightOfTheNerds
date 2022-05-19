@@ -6,6 +6,6 @@ public class SceneButton : MonoBehaviour
 {
     public void buttonPress()
     {
-        Loader.Load(Loader.Scene.SampleScene);
+        Loader.Load(Loader.Scene.CottonScene); 
     }
 }

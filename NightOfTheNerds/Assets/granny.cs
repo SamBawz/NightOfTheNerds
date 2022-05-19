@@ -5,6 +5,7 @@ using UnityEngine;
 public class granny : MonoBehaviour
 {
     float dist;
+    bool talked = false;
 
     // Start is called before the first frame update.
     void Start()
@@ -25,11 +26,16 @@ public class granny : MonoBehaviour
             {
                 Audio.instance.sounds[0].playSound();
 
-                //Active quests
-                Quests.quests[0].completed = true;
-                Quests.quests[1].activated = true;
-                Quests.quests[3].activated = true;
-                Quests.quests[4].activated = true;
+                if (!talked)
+                {
+                    //Active quests
+                    Quests.quests[0].completed = true;
+                    Quests.quests[1].activated = true;
+                    Quests.quests[3].activated = true;
+                    Quests.quests[4].activated = true;
+
+                    talked = true;
+                }
             }
         }
     }

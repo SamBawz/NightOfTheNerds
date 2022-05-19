@@ -25,7 +25,7 @@ public class Portal : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            Loader.Load(Loader.Scene.IntroScene);
+            Loader.Load(Loader.Scene.EndScene);
         }       
     }
 }

@@ -58,13 +58,15 @@ public static class Quests
 
     public static void clearQuestLog()
     {
+        questsCompleted = 0;
+        /*
         foreach (Quest quest in quests)
         {
             quest.activated = false;
             quest.completed = false;
         }
-        questsCompleted = 0;
+        */
 
-        //Clear the description of the ui
+        List<Quest> quests = new List<Quest>();
     }
 }

@@ -20,7 +20,7 @@ public class TeleportCube : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            Loader.Load(Loader.Scene.SampleScene);
+            Loader.Load(Loader.Scene.CottonScene);
         }
     }
 }

@@ -9,11 +9,12 @@ public static class Loader
     {
         IntroScene,
         CottonScene,
-        SampleScene
+        EndScene
     }
 
     public static void Load(Scene scene)
     {
+        Audio.resetAudio();
         Quests.clearQuestLog();
         SceneManager.LoadScene(scene.ToString());
     }

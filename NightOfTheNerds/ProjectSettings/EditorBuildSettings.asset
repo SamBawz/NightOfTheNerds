@@ -8,12 +8,18 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/IntroScene.unity
     guid: 9fc0d4010bbf28b4594072e72b8655ab
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 98a81b5c71a2b844082f9f41a02e73b6
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/End scene.unity
     guid: 39bb526b89171184199d236e5b7286ea
+  - enabled: 1
+    path: Assets/Scenes/CottonScene.unity
+    guid: 84c90c076dffbbb4aa6580f62d568276
+  - enabled: 1
+    path: Assets/Scenes/EndScene.unity
+    guid: 01d659adeced524409650304df09e8c6
   m_configObjects:
     Unity.XR.Oculus.Settings: {fileID: 11400000, guid: bfa1182bd221b4ca89619141f66f1260,
       type: 2}
