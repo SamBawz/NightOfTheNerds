@@ -12,7 +12,7 @@ public class CottonFarm : MonoBehaviour
         portal.SetActive(false);
 
         //Create all quests
-        Quests.Quest quest_cotton_0 = new Quests.Quest("Praat met oma", false);
+        Quests.Quest quest_cotton_0 = new Quests.Quest("Praat met oma", true);
         Quests.Quest quest_cotton_1 = new Quests.Quest("Vul de gieter met water", false);
         Quests.Quest quest_cotton_2 = new Quests.Quest("Geef de planten water", false);
         Quests.Quest quest_cotton_3 = new Quests.Quest("Pluk 4 bollen katoen en stop ze in de mand", false);
