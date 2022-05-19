@@ -9,25 +9,36 @@ public class CottonFarm : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        //portal.SetActive(false);
+        portal.SetActive(false);
 
-        //Active relevant quests for scene
-        foreach(Quests.Quest quest in Quests.quests)
-        {
-            if (quest.id == 1)
-            {
-                quest.activated = true;
-            }
-        }
+        //Create all quests
+        Quests.Quest quest_cotton_0 = new Quests.Quest("Praat met oma", false);
+        Quests.Quest quest_cotton_1 = new Quests.Quest("Vul de gieter met water", false);
+        Quests.Quest quest_cotton_2 = new Quests.Quest("Geef de planten water", false);
+        Quests.Quest quest_cotton_3 = new Quests.Quest("Pluk 4 bollen katoen en stop ze in de mand", false);
+        Quests.Quest quest_cotton_4 = new Quests.Quest("Haal de pesticiden uit de vaten", false);
+
+        Quests.quests[0].activated = true;
     }
 
     // Update is called once per frame.
     void Update()
     {
-        if(Quests.questsCompleted > 5)
+        if (Quests.questsCompleted >= 5)
         {
             //Activate portal
             portal.SetActive(true);
+            Audio.instance.sounds[2].playSound();
         }
+
+        /*
+        foreach(Quests.Quest quest in Quests.quests)
+        {
+            if (quest.completed)
+            {
+                Debug.Log(quest.description);
+            }
+        }
+        */
     }
 }

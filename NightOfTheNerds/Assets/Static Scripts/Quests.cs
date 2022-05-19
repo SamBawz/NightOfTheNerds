@@ -18,9 +18,11 @@ public static class Quests
         public bool activated;
         public bool _completed;
 
-        public bool completed {
-            get { return _completed; } 
-            set { 
+        public bool completed
+        {
+            get { return _completed; }
+            set
+            {
                 _completed = value;
 
                 //Count how many quests are completed
@@ -33,7 +35,7 @@ public static class Quests
                     }
                 }
                 questsCompleted = numberCompleted;
-            }  
+            }
         }
 
         //Constructor
@@ -56,7 +58,7 @@ public static class Quests
 
     public static void clearQuestLog()
     {
-        foreach(Quest quest in quests)
+        foreach (Quest quest in quests)
         {
             quest.activated = false;
             quest.completed = false;

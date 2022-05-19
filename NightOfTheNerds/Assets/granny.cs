@@ -9,7 +9,7 @@ public class granny : MonoBehaviour
     // Start is called before the first frame update.
     void Start()
     {
-        
+
     }
 
     // Update is called once per frame
@@ -24,6 +24,12 @@ public class granny : MonoBehaviour
             if (dist < 10)
             {
                 Audio.instance.sounds[0].playSound();
+
+                //Active quests
+                Quests.quests[0].completed = true;
+                Quests.quests[1].activated = true;
+                Quests.quests[3].activated = true;
+                Quests.quests[4].activated = true;
             }
         }
     }
