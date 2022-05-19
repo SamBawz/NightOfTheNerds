@@ -51,7 +51,7 @@ public static class Quests
         }
     }
 
-    //All quests get automatically added to this list
+    //All quests get automatically added to this list.
     public static List<Quest> quests = new List<Quest>();
 
     public static void clearQuestLog()
