@@ -34,7 +34,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -39.5, y: 41.3}
+  m_AnchoredPosition: {x: -39.5, y: 2.4}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4550562485969887588
@@ -65,7 +65,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 722710226e9ed574b8dfb3e223d14c27, type: 3}
+  m_Texture: {fileID: 2800000, guid: 152da8bacf3f3fe449bdb126e53e6031, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -106,7 +106,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -39.5, y: 0.9}
+  m_AnchoredPosition: {x: -39.5, y: 21.1}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6655288672267637110
@@ -137,7 +137,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 722710226e9ed574b8dfb3e223d14c27, type: 3}
+  m_Texture: {fileID: 2800000, guid: 152da8bacf3f3fe449bdb126e53e6031, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -916,15 +916,15 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 950998042975449016}
-        m_TargetAssemblyTypeName: Quit, Assembly-CSharp
-        m_MethodName: ResetGame
-        m_Mode: 1
+        m_TargetAssemblyTypeName: SwapScene, Assembly-CSharp
+        m_MethodName: Swap
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: 
+          m_StringArgument: IntroScene
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &950998042975449016
@@ -1072,8 +1072,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fb441248ff5811243a7cfecbe3d65892, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  images: []
-  questsTxt: []
+  images:
+  - {fileID: 3283483863240620611}
+  - {fileID: 551201358771970089}
+  - {fileID: 4088706549555423540}
+  - {fileID: 4788009715576038651}
+  questsTxt:
+  - {fileID: 4788009715703747339}
+  - {fileID: 4788009715232929593}
+  - {fileID: 4788009714116380408}
+  - {fileID: 4788009715510099593}
 --- !u!1 &4788009714527866423
 GameObject:
   m_ObjectHideFlags: 0
@@ -2286,15 +2294,15 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1654783525973506047}
-        m_TargetAssemblyTypeName: Quit, Assembly-CSharp
-        m_MethodName: ResetGame
-        m_Mode: 1
+        m_TargetAssemblyTypeName: SwapScene, Assembly-CSharp
+        m_MethodName: Swap
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: 
+          m_StringArgument: IntroScene
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &1654783525973506047
@@ -2622,7 +2630,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -39.5, y: -17.7}
+  m_AnchoredPosition: {x: -39.5, y: -18}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4788009715576038644
@@ -2653,7 +2661,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 722710226e9ed574b8dfb3e223d14c27, type: 3}
+  m_Texture: {fileID: 2800000, guid: 152da8bacf3f3fe449bdb126e53e6031, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -3205,7 +3213,7 @@ GameObject:
   - component: {fileID: 756000131173787810}
   m_Layer: 7
   m_Name: VR Rig 3
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3381,6 +3389,8 @@ GameObject:
   - component: {fileID: 5370418245074662229}
   - component: {fileID: 5370418245074662231}
   - component: {fileID: 5370418245074662230}
+  - component: {fileID: 500183451}
+  - component: {fileID: 500183450}
   m_Layer: 8
   m_Name: Right Hand
   m_TagString: Untagged
@@ -3543,7 +3553,36 @@ SphereCollider:
   m_IsTrigger: 1
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.2
+  m_Radius: 0.1
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!54 &500183451
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5370418245074662235}
+  serializedVersion: 2
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!135 &500183450
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5370418245074662235}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.05
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &5370418245792305677
 GameObject:
@@ -3593,6 +3632,8 @@ GameObject:
   - component: {fileID: 5370418245800773096}
   - component: {fileID: 5370418245800773092}
   - component: {fileID: 5370418245800773098}
+  - component: {fileID: 1292124141}
+  - component: {fileID: 1292124140}
   m_Layer: 8
   m_Name: Left Hand
   m_TagString: Untagged
@@ -3747,6 +3788,35 @@ SphereCollider:
   serializedVersion: 2
   m_Radius: 0.2
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!54 &1292124141
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5370418245800773102}
+  serializedVersion: 2
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!135 &1292124140
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5370418245800773102}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.1
+  m_Center: {x: 1.4243624e-11, y: -1.3309027e-11, z: -0.022140848}
 --- !u!1 &5370418246071531177
 GameObject:
   m_ObjectHideFlags: 0
@@ -3916,7 +3986,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -39.5, y: 21.4}
+  m_AnchoredPosition: {x: -39.5, y: 39.3}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4901435109150801613
@@ -3947,7 +4017,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 722710226e9ed574b8dfb3e223d14c27, type: 3}
+  m_Texture: {fileID: 2800000, guid: 152da8bacf3f3fe449bdb126e53e6031, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0

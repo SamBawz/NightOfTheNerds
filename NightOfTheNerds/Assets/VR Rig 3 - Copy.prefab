@@ -3041,7 +3041,7 @@ GameObject:
   - component: {fileID: 4788009713878220731}
   - component: {fileID: 756000131173787810}
   m_Layer: 7
-  m_Name: VR Rig 3
+  m_Name: VR Rig 3 - Copy
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

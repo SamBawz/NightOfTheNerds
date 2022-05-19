@@ -14,6 +14,7 @@ public class UpdateUIQuests : MonoBehaviour
         {
             image.enabled = false;
         }
+
         foreach (Text txt in questsTxt)
         {
             txt.text = "???";
