@@ -8,7 +8,7 @@ public class Audio : MonoBehaviour
     AudioSource audioSource;
     public Sound[] sounds;
 
-    //System serializable is necessary to add sound objects to the sounds list from the unity editor
+    //System serializable is necessary to add sound objects to the sounds list from the unity editor.
     [System.Serializable]
     public class Sound
     {

@@ -17,7 +17,7 @@ public class spillage : MonoBehaviour
     void Update()
     {
         if (Mathf.Abs(Vector3.Dot(transform.up, Vector3.down)) < 0.125f) {
-            // Barrel is primarily neither up nor down, within 1/8 of a 90 degree rotation
+            // Barrel is primarily neither up nor down, within 1/8 of a 90 degree rotation.
             if (!spilled) {
                 Debug.Log(transform.rotation);
                 spilled = true;

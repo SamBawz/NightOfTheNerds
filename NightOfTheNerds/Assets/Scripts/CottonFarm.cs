@@ -21,7 +21,7 @@ public class CottonFarm : MonoBehaviour
         }
     }
 
-    // Update is called once per frame
+    // Update is called once per frame.
     void Update()
     {
         if(Quests.questsCompleted > 5)
