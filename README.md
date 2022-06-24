@@ -66,6 +66,7 @@ Versie 1.5
 10-5-2022
 End-screen video implemented
 
+Versie 1.6
 11-5-2022
 Pause/play buttons
 Pause play buttons v2
