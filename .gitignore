@@ -9,8 +9,8 @@ sysinfo.txt
 # Visual Studio / MonoDevelop Generated
 ExportedObj/
 obj/
-*.csproj
 *.unityproj
+*.csproj
 *.sln
 *.suo
 *.tmp
