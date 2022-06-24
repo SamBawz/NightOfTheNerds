@@ -27,8 +27,24 @@ Groepsleden en stakeholder voornamelijk Omar Kacimi
 
 Fontys hogeschool
 
-# Auteur
+## Auteur
 
 Omar Kacimi
 
 ## Versie beheer
+
+**06-04-2022 Versie 1.0 - Branch creatie**
+De branch is hier aangemaakt, nieuwe scene gecreëerd in unity genaamd introScene.
+
+**14-04-2022 Versie 1.1 - Merge main branche**
+De main branche is gemerged met de introscene, nieuwe componenten toegevoegd.
+
+**20-04-2022 Versie 1.2 - Redesign**
+Complete redesign look and feel introscene`
+
+**28-04-2022 Versie 1.3 - T-shirt rain & dialuege**
+Vroege versie van de dialoog toegevoegd. Particles toegevoegd, zorgt voor meer interactie en sfeer. T-shirt rain
+
+**28-04-2022 Versie 2.0 - Intro video**
+Introscene branch gemerged met main branch, vervolgens een versie 2 gecreëerd genaamd IntroVideo.
+
