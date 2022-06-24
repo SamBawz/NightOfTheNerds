@@ -1,4 +1,12 @@
 # NightofTheNerds
+Made in Unity.
+
+For this project we have created a VR game that teaches young people about the fast fashion problem. 
+What is fast fashion? Check out this link! https://goodonyou.eco/what-is-fast-fashion/
+
+This project currently contains 3 scenes: Statscene, the farm scene and the endscene each having it's own purpose.
+Originally we wanted to inform about all stages of the production of clothes, but because of short time we only made 1 scene.
+In the farm scene is a farmer who asks the player to complete some tasks for her. Upon completing each task the player gets information about the topic he just handled. The start- and endscene are there to welcome the player or to not have an abrupt ending.
 
 
 
